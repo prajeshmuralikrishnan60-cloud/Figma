@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date: 7/12/26
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
